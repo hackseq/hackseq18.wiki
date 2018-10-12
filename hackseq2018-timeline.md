@@ -1,6 +1,7 @@
 Located here is the timeline for hackseq18 broken down by date to event. For timeline breakdown per task, please go to each separate role/task
 
 # Overview
+general breakdown of the months/weeks of organization into phases
 
 # Organizational Meetings
 Below are all the organizational meetings with highlighted tasks and milestones listed. To see full meeting minutes, click on each meeting.
