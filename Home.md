@@ -4,11 +4,12 @@ In this document we try document our efforts as organizers of hackseq18 since Ma
 # Organizers
 The team consisted of 10 organizers this year
 ### Roles
-- Website
-- Sponsorship and Fundraising
-- Social Media
 - Email Communications
 - General Logistics
-- Team Leaders
-- Participants
+- Participant Applications
+- Participant Sorting and RSVP
+- Social Media
+- Sponsorship and Fundraising
 - Tech Support
+- Team Leaders Applications
+- Website
