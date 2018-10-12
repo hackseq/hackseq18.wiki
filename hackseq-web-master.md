@@ -1,0 +1,49 @@
+# hackseq web master / graphic design
+
+Great, so you've decided to be the hackseq webmaster, if you're reading this page then you're ahead of the curve already. Most of the work is done ahead of time so the overall time commitment may be higher then other roles (~40 hours / year) but it's much more spread out then some roles which have short bursts of work.
+
+For the website there are essentially three **persona** (user-cases) which you need to consider. These are generalizations and just get you thinking about who will visit the site.
+
+1. **The Team Leader**: I'm an experienced bioinformatician or biologist. Most likely a graduate student or post-doc. I may be hesitant if my idea is worth doing at hackseq (it is, I just need to be encouraged) or if I have the team leader skills to manage people (I do, I just might need support from the organizers). The information important to me would be:
+   - What is the scope of a 3-day hackseq project.
+   - What are the time commitments required from me, before and during the event?
+   - How big/small will my team be?
+
+2. **Industry Team Leader**: I work in either communications or development at a company and I'd be interested in leading a team. Much the same as a **Academic Team Leader**. It's important for me to understand how hackseq IP will work, and that I understand everything created at hackseq will be open-source and freely available. 
+
+3. **The Participant**: I'm super stoked to develop and learn about bioinformatics. I'm likely to be a student but can come from any walk of life. If I visit the site outside of participant recruitment phase, I want to leave my email so that you can contact me when recruitment happens. During the participant recruitment phase, I want to have a good understanding of each project so that I can join and meaningfully contribute to a project with my unique skillset.
+
+4. **Potential Partner/Sponsor**: I work in communications or outreach for either an academic or industry setting. I want to support local events and get the chance for meaningful outreach with students. I'd like to know what a hackathon is, how it brings together students who I want to reach and supports the local bio-tech sector.
+
+## Mission Critical
+- Keep the [hackseq website](https://www.hackseq.com) up to date, aesthetic and informative.
+- Develop pages for the event.
+
+## Timeline
+- Late February: The hackseq website and domain need to be paid for on squarespace.
+
+### Pre-Team Lead Recruitment:
+Goal: Upkeep of the website.
+- Clean up the website / pages from previous years for a blank start.
+- If this doesn't exist, make the projects and their descriptions from previous years easily navigable.
+
+### Initializing Event
+- Choose a design 'theme' for the year, the idea being that any media should follow that theme. (i.e. in hackseq18 we choose [vaporwave/win95](https://hackseq.github.io/hs18/2018/08/12/README.txt.html), so color palettes matched that)
+- On the front page make the basic information regarding hackseq easily information or create a [splash page](https://hackseq.github.io/hs18/2018/08/12/README.txt.html) for this event. All personas will visit the page at this time, but traffic will generally be low.
+
+### Team Lead Recruitment Phase:
+Goal: Gather resources to create ['Projects Page'](https://hackseq.github.io/hs18/2018/08/11/Projects2018.txt.html).
+- Organize the website for 'team lead' personas.
+- Access to previous projects as examples, and direction to the [
+- In the Team Lead application you will need the following information:
+   - ~250 word abstract about the project written to **recruit** potential participants
+   - An outline of what kind of participants you'd like to join your team.
+
+### Participant Recruitment Phase:
+
+### Pre-event:
+Goal: Initialize online resources for hackseq
+- Schedule page 
+- Github repo for each project
+- Slack channel
+- 
