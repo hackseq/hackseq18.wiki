@@ -1,5 +1,5 @@
 # Intro
-In this document we try document our efforts as organizers of hackseq18 since March 2018 until the 
+In this document we try document our efforts as organizers of hackseq18 since March 2018 until the event
 
 # Organizers
 The team consisted of 10 organizers this year with roles/tasks broken down in the following categories. Click on each task to go to see further details
@@ -14,7 +14,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
   - please see hackseq18 private repo for financial information.
 - Tech Support
 - Team Leaders Applications
-- Website
+- [Webmaster + Design](https://github.com/hackseq/hackseq18/wiki/webmaster)
 
 ## Other Notable Tasks
 - Swag
