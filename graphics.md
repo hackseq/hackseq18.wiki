@@ -5,7 +5,7 @@
 ## Central Style Philosophy
 - The core of hackseq design is reflected in it's logo: punk rock (homage to black flag) and DIY
 - All scientific representations must be 100% accurate and/or based on real data
-- Keep the writing direct and include { $PSEDUOCODE } 
+- Keep the writing direct and include { $PSEUDOCODE } 
 
 ## Design Assets
 [hackseq Graphics Repo](https://github.com/hackseq/hackseq_graphics) contains all design assets from previous years. Update this with your own files as you design them for future years.
