@@ -5,7 +5,7 @@ In this document we try document our efforts as organizers of hackseq18 since Ma
 The team consisted of 10 organizers this year with roles/tasks broken down in the following categories. Click on each task to go to see further details
 
 ## Roles
-- Email Communications
+- [Email and Communications](https://github.com/hackseq/hackseq18/wiki/Email-and-communication)
 - General Logistics
 - Participant Applications
 - Secretary
