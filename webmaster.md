@@ -1,6 +1,8 @@
-# hackseq web master / graphic design
-
+# hackseq web master
 Great, so you've decided to be the hackseq webmaster! Most of the work is done ahead of time so the overall time commitment may be higher then other roles (~40 hours / year) but it's much more spread out then some roles which have short bursts of work. This role synergizes well with the [Graphic Design](https://github.com/hackseq/hackseq18/wiki/graphics) role.
+
+## Contact Information
+- Artem Babaian - artem.babaian {at} gmail
 
 ### Skillset
 - Web development (largely squarespace)
