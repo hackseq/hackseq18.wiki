@@ -3,6 +3,7 @@ In this document we try document our efforts as organizers of hackseq18 since Ma
 
 # Organizers
 The team consisted of 10 organizers this year with roles/tasks broken down in the following categories. Click on each task to go to see further details
+
 ## Roles
 - Email Communications
 - General Logistics
@@ -18,6 +19,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - Swag
 - Food
 - Participant Sorting and RSVP
+- Debrief and Documentation
 
 ## Timeline
 - Link to hackseq18 timeline
