@@ -1,6 +1,7 @@
 # Who was in charge?
 Everybody had access to the email address (hackseq@gmail.com). However, [@baraaorabi](https://github.com/baraaorabi) was designated member to be in charge of the email. So if you have any questions, ask him. 
 
+# Main responsibilities
 ## Mailing list
 One of my (baraaorabi's) main tasks was to ensure that mailing list is up to date. The website (hackseq.com) has a mailing list signup form that allows people to send in their name and email address. The website, hosted on foursquare.com, will forward those signups to the email. What I would do then is to, every once in while, manually add the those signups as a Gmail contact and add `hackseq-mailing-list` label to them. 
 
@@ -9,4 +10,14 @@ Another thing that I had to do was to always check the email and address any que
 
 ## Sending out RSVP's and email reminders
 After participant sorting, I wrote and sent emails to all projects sorted participants. I also sent out the emails the day before the event to the participants ([template](https://github.com/hackseq/hackseq18/issues/37)) and to the team leads ([template](https://github.com/hackseq/hackseq18/issues/38)). 
+
+# Caveates and suggestions
+## Archive emails to keep the inbox clean
+You are going to be handed the email with an empty inbox. Any email that is sorted out is archived right away. 
+
+## Snooze emails
+Gmail email Snooze feature is awesome, make use it.
+
+## Sign the emails you write with your name
+You are not the only person using the email. People like to know the name of the person they are talking to. Personally, the only exception I had for this were mass emails (like mail list announcements and participant RSVP).
 
