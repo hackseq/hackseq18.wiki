@@ -57,3 +57,8 @@ Goal: Initialize online resources for hackseq
 - [Schedule page](https://hackseq.github.io/hs18/2018/08/11/Schedule.html) should be online as soon as it's finalized
 - Github repo for each project should go online ~2 weeks prior
 - Slack channel for everyone to should go online in the week leading up to the event.
+
+### During the event:
+Goal: Sit back and relax! Job well done.
+
+glhf
