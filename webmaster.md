@@ -2,6 +2,8 @@
 
 Great, so you've decided to be the hackseq webmaster, if you're reading this page then you're ahead of the curve already. Most of the work is done ahead of time so the overall time commitment may be higher then other roles (~40 hours / year) but it's much more spread out then some roles which have short bursts of work.
 
+# Personas
+
 For the website there are essentially three **persona** (user-cases) which you need to consider. These are generalizations and just get you thinking about who will visit the site.
 
 1. **The Team Leader**: I'm an experienced bioinformatician or biologist. Most likely a graduate student or post-doc. I may be hesitant if my idea is worth doing at hackseq (it is, I just need to be encouraged) or if I have the team leader skills to manage people (I do, I just might need support from the organizers). The information important to me would be:
@@ -15,17 +17,19 @@ For the website there are essentially three **persona** (user-cases) which you n
 
 4. **Potential Partner/Sponsor**: I work in communications or outreach for either an academic or industry setting. I want to support local events and get the chance for meaningful outreach with students. I'd like to know what a hackathon is, how it brings together students who I want to reach and supports the local bio-tech sector.
 
+
+# Outline of tasks
+
 ## Mission Critical
 - Keep the [hackseq website](https://www.hackseq.com) up to date, aesthetic and informative.
 - Develop pages for the event.
-
-## Timeline
 - Late February: The hackseq website and domain need to be paid for on squarespace.
 
 ### Pre-Team Lead Recruitment:
 Goal: Upkeep of the website.
 - Clean up the website / pages from previous years for a blank start.
 - If this doesn't exist, make the projects and their descriptions from previous years easily navigable.
+- The 'sponsor' persona will be visiting the page so explain what hackseq is all about, have media showing the size of the event.
 
 ### Initializing Event
 - Choose a design 'theme' for the year, the idea being that any media should follow that theme. (i.e. in hackseq18 we choose [vaporwave/win95](https://hackseq.github.io/hs18/2018/08/12/README.txt.html), so color palettes matched that)
@@ -33,17 +37,20 @@ Goal: Upkeep of the website.
 
 ### Team Lead Recruitment Phase:
 Goal: Gather resources to create ['Projects Page'](https://hackseq.github.io/hs18/2018/08/11/Projects2018.txt.html).
-- Organize the website for 'team lead' personas.
-- Access to previous projects as examples, and direction to the [
-- In the Team Lead application you will need the following information:
+- Organize the website for 'team leads' and 'sponsor' personas.
+- Access to previous projects as examples, and direction to the [Team Lead Application Page](https://hackseq.github.io/hs18/2018/03/14/team-leads.txt.html)
+- In the Team Lead Application Forms you will need to gather the following information:
    - ~250 word abstract about the project written to **recruit** potential participants
    - An outline of what kind of participants you'd like to join your team.
 
 ### Participant Recruitment Phase:
+Goal: Promote each of the Event Projects to recruit the right participants.
+- Organize the website for 'Participant personas.
+- Have clear links which explain 1) How to sign up for hackseq and 2) What are the projects which are happening so that I can choose the correct project for me.
 
 ### Pre-event:
 Goal: Initialize online resources for hackseq
-- Schedule page 
-- Github repo for each project
-- Slack channel
+- [Schedule page](https://hackseq.github.io/hs18/2018/08/11/Schedule.html) should be online as soon as it's finilized
+- Github repo for each project should go online ~2 weeks prior
+- Slack channel for everyone to should go online in the week leading up to the event.
 - 
