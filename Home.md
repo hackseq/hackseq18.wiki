@@ -14,7 +14,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
   - please see hackseq18 private repo for financial information.
 - Tech Support
 - Team Leaders Applications
-- [Webmaster + Design](https://github.com/hackseq/hackseq18/wiki/webmaster)
+- [Webmaster](https://github.com/hackseq/hackseq18/wiki/webmaster)
 
 ## Other Notable Tasks
 - Swag
