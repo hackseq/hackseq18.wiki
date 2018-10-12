@@ -15,7 +15,9 @@ We the same regarding opening the participant applications in late August.
 ## Sending out RSVP's and email reminders
 After participant sorting, I wrote and sent emails to all projects sorted participants. I also sent out the emails the day before the event to the participants ([template](https://github.com/hackseq/hackseq18/issues/37)) and to the team leads ([template](https://github.com/hackseq/hackseq18/issues/38)). 
 We sent out the first batch of RSVP's the day after sorting the participants. We did the sorting in late Sept, the week right after having closed participant applications.
+
 > Note I: We have not anticipated that we get the high number of participant applications relative to the small number of projects we had this year. We probably should have noted that applying does not guarantee a spot if we think that we can't accommodate that many participants.
+
 > Note II: I think we should have sent out team lead and participant reminder at least 3-5 days before the event, not a day before.
 
 # Caveates and suggestions
