@@ -10,13 +10,14 @@ Another thing that I had to do was to always check the email and address any que
 
 ## Sending out RSVP's and email reminders
 After participant sorting, I wrote and sent emails to all projects sorted participants. I also sent out the emails the day before the event to the participants ([template](https://github.com/hackseq/hackseq18/issues/37)) and to the team leads ([template](https://github.com/hackseq/hackseq18/issues/38)). 
+> Note: I think we should have sent out team lead and participant reminder at least 3-5 days before the event, not a day before.
 
 # Caveates and suggestions
 ## Archive emails to keep the inbox clean
 You are going to be handed the email with an empty inbox. Any email that is sorted out is archived right away. 
 
 ## Snooze emails
-Gmail email Snooze feature is awesome, make use it.
+Gmail email [Snooze](https://support.google.com/mail/answer/7622010?co=GENIE.Platform%3DDesktop&hl=en) feature is awesome, make use it.
 
 ## Sign the emails you write with your name
 You are not the only person using the email. People like to know the name of the person they are talking to. Personally, the only exception I had for this were mass emails (like mail list announcements and participant RSVP).
