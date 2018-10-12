@@ -1,10 +1,10 @@
 # <Role Title>
 Brief Description of the role, what you did and time commitment over the year.
 
-##**Mission Critical**: What is the core mission of your organizational role?
+**Mission Critical**: What is the core mission of your organizational role?
 
 ### Contact Information
-<Your Name> : <Your Email>
+\<Your Name\> : \<Your Email\>
 
 ## Skillsets
 - Proficiency in <Skill 1> is an asset to this role because...
