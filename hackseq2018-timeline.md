@@ -1,1 +1,8 @@
 Located here is the timeline for hackseq18 broken down by date to event. For timeline breakdown per task, please go to each separate role/task
+
+# Organizational Meetings
+Below are all the organizational meetings with highlighted tasks and milestones listed. To see full meeting minutes, click on each meeting.
+
+Our meetings were held at BCCRC either in a lab meeting room (when available) or a downstairs boardroom
+
+## [#1: March 12th](https://github.com/hackseq/hackseq18/issues/1)
