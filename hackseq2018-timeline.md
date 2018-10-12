@@ -18,3 +18,5 @@ This is a transition meeting where previous years' organizers meet the new ones
 ### Key points
 - assign each organizer a role
 - generally discuss milestones for each role
+- decide on dates for event
+  - pick 2-3 dates in case location is booked
