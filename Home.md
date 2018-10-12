@@ -21,7 +21,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 ## Other Notable Tasks
 - Swag
 - Food
-- Participant Sorting and RSVP
+- [Participant Sorting and RSVP](https://github.com/hackseq/hackseq18/wiki/Participant-Sorting-&-RSVP)
 - Debrief and Documentation
 - [Graphics](https://github.com/hackseq/hackseq18/wiki/graphics)
 - Writing Workshop
