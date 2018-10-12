@@ -1,6 +1,10 @@
 # hackseq web master / graphic design
 
-Great, so you've decided to be the hackseq webmaster, if you're reading this page then you're ahead of the curve already. Most of the work is done ahead of time so the overall time commitment may be higher then other roles (~40 hours / year) but it's much more spread out then some roles which have short bursts of work.
+Great, so you've decided to be the hackseq webmaster! Most of the work is done ahead of time so the overall time commitment may be higher then other roles (~40 hours / year) but it's much more spread out then some roles which have short bursts of work. This role synergizes well with the [Graphic Design](https://github.com/hackseq/hackseq18/wiki/graphics) role.
+
+### Skillset
+- Web development (largely squarespace)
+- Graphic design
 
 ## Mission Critical
 - Keep the [hackseq website](https://www.hackseq.com) up to date, A E S T H E T I  C and informative.
