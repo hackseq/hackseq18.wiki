@@ -10,3 +10,8 @@ This is a transition meeting where previous years' organizers meet the new ones
 ### Key points
 - baseline of what needs to be done in the next year
 - any major things to note (structure, general logistics, etc)
+
+## [#2: March 26th](https://github.com/hackseq/hackseq18/issues/2)
+### Key points
+- assign each organizer a role
+- generally discuss milestones for each role
