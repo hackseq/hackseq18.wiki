@@ -2,12 +2,13 @@
 In this document we try document our efforts as organizers of hackseq18 since March 2018 until the 
 
 # Organizers
-The team consisted of 10 organizers this year
+The team consisted of 10 organizers this year with roles/tasks broken down in the following categories. Click on each task to go to see further details
 ### Roles
 - Email Communications
 - General Logistics
 - Participant Applications
 - Participant Sorting and RSVP
+- Secretary
 - Social Media
 - Sponsorship and Fundraising
 - Tech Support
