@@ -1,6 +1,8 @@
 # Intro
 In this document we try document our efforts as organizers of hackseq18 since March 2018 until the event
 
+### [Role Template for Writing up](https://github.com/hackseq/hackseq18/wiki/role_template) 
+
 # Organizers
 The team consisted of 10 organizers this year with roles/tasks broken down in the following categories. Click on each task to go to see further details
 
