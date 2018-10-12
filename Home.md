@@ -22,5 +22,5 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - Debrief and Documentation
 
 ## Timeline
-- Link to hackseq18 timeline
-- Link to suggested timeline
+- [hackseq2018](https://github.com/hackseq/hackseq18/wiki/hackseq2018-timeline)
+- suggested breakdown of timeline
