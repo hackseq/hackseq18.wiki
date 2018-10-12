@@ -2,4 +2,7 @@
 Everybody had access to the email address (hackseq@gmail.com). However, [@baraaorabi](https://github.com/baraaorabi) was designated member to be in charge of the email. So if you have any questions, ask him. 
 
 ## Mailing list
-One of my (baraaorabi's) main tasks was to ensure that mailing list is up to date. The website (hackseq.com) has a mailing list signup form that allows people to send in their 
+One of my (baraaorabi's) main tasks was to ensure that mailing list is up to date. The website (hackseq.com) has a mailing list signup form that allows people to send in their name and email address. The website, hosted on foursquare.com, will forward those signups to the email. What I would do then is to, every once in while, manually add the those signups as a Gmail contact and add `hackseq-mailing-list` label to them. 
+
+## Keeping an eye on the email
+Another thing that I had to do was to always check the email and address any questions that people might have. This was especially important during the RSVP period in the last two weeks before the event. 
