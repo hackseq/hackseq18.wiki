@@ -6,3 +6,7 @@ Below are all the organizational meetings with highlighted tasks and milestones 
 Our meetings were held at BCCRC either in a lab meeting room (when available) or a downstairs boardroom
 
 ## [#1: March 12th](https://github.com/hackseq/hackseq18/issues/1)
+This is a transition meeting where previous years' organizers meet the new ones
+### Key points
+- baseline of what needs to be done in the next year
+- any major things to note (structure, general logistics, etc)
