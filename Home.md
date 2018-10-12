@@ -11,6 +11,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - Secretary
 - Social Media
 - Sponsorship and Fundraising
+- Swag
 - Tech Support
 - Team Leaders Applications
 - Website
