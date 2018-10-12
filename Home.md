@@ -7,11 +7,14 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - Email Communications
 - General Logistics
 - Participant Applications
-- Participant Sorting and RSVP
 - Secretary
 - Social Media
 - Sponsorship and Fundraising
-- Swag
 - Tech Support
 - Team Leaders Applications
 - Website
+
+# Other Tasks
+- Swag
+- Food
+- Participant Sorting and RSVP
