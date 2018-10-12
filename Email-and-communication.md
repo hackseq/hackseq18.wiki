@@ -9,12 +9,14 @@ One of my (baraaorabi's) main tasks was to ensure that mailing list is up to dat
 Another thing that I had to do was to always check the email and address any questions that people might have. This was especially important during the RSVP period in the last two weeks before the event. 
 
 ## Sending out Team Lead & Participant applications announcements
-We sent emails to our mail list for team lead applications in MONTH.
-We the same regarding opening the participant applications in MONTH.
+We sent emails to our mail list for team lead applications in late April.
+We the same regarding opening the participant applications in late August.
 
 ## Sending out RSVP's and email reminders
 After participant sorting, I wrote and sent emails to all projects sorted participants. I also sent out the emails the day before the event to the participants ([template](https://github.com/hackseq/hackseq18/issues/37)) and to the team leads ([template](https://github.com/hackseq/hackseq18/issues/38)). 
-> Note: I think we should have sent out team lead and participant reminder at least 3-5 days before the event, not a day before.
+We sent out the first batch of RSVP's the day after sorting the participants. We did the sorting in late Sept, the week right after having closed participant applications.
+> Note I: We have not anticipated that we get the high number of participant applications relative to the small number of projects we had this year. We probably should have noted that applying does not guarantee a spot if we think that we can't accommodate that many participants.
+> Note II: I think we should have sent out team lead and participant reminder at least 3-5 days before the event, not a day before.
 
 # Caveates and suggestions
 ## Archive emails to keep the inbox clean
