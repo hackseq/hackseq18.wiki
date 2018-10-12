@@ -10,10 +10,8 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - Participant Applications
 - Secretary
 - Social Media
-- Sponsorship and Fundraising
+- [Sponsorship and Financing](https://github.com/hackseq/hackseq18_private/wiki/Sponsorship)
   - please see hackseq18 private repo for financial information.
-  -
- https://github.com/hackseq/hackseq18_private/wiki/Sponsorship
 - Tech Support
 - Team Leaders Applications
 - Website
