@@ -19,7 +19,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - [Webmaster](https://github.com/hackseq/hackseq18/wiki/webmaster)
 
 ## Other Notable Tasks
-- Swag
+- [Swag](https://github.com/hackseq/hackseq18/wiki/swag)
 - Food
 - [Participant Sorting and RSVP](https://github.com/hackseq/hackseq18/wiki/Participant-Sorting-&-RSVP)
 - Debrief and Documentation
