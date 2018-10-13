@@ -24,7 +24,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 - [Participant Sorting and RSVP](https://github.com/hackseq/hackseq18/wiki/Participant-Sorting-&-RSVP)
 - Debrief and Documentation
 - [Graphics](https://github.com/hackseq/hackseq18/wiki/graphics)
-- Writing Workshop
+- [Writing Workshop](https://github.com/hackseq/hackseq18/wiki/Writing-Workshop)
 
 ## Timeline
 - [hackseq2018](https://github.com/hackseq/hackseq18/wiki/hackseq2018-timeline)
