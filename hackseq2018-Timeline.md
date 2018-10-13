@@ -46,7 +46,19 @@ This is a transition meeting where previous years' organizers meet the new ones
 ### Key points
 - team lead interviews
   -  ran "mock interview" with organizers who were applicants
-  - sign up rest of organizers to interview applicants by end of July
+  - sign up rest of organizers to interview applicants by end of 
 - start preparing participant application form
 - send ad "slide" to professors as advertisement
 - tentative schedule development for event
+
+## [#7: July 30](https://github.com/hackseq/hackseq18/issues/18)
+### Key points
+- change frequency of organizational meetings
+- confirmed team leaders
+  - have project description pages
+- confirmed location booking 
+- first wave of participant application emails for **Aug. 13**
+
+
+## [#7: July 30](https://github.com/hackseq/hackseq18/issues/18)
+### Key points
