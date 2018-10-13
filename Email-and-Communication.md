@@ -15,8 +15,10 @@ We sent out announcements regarding opening the participant applications in late
 Among the places we advertised to:
 - Our own hackseq mailing list
 - UBC/SFU Bioinformatics Program (sharonr@bcgsc.ca)
-- MedGen
+- UBC MedGen
 - UBC Physics
+- UBC Computer Science
+- UBC Masters of Data Science
 - SFU Computing Science Grad mail list
 - SFU Math
 - SFU Omics
