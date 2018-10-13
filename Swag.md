@@ -11,9 +11,6 @@ Every hackseq has offered stickers for people to put on their laptops/gear. This
  <img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/0_logo/hackseq_logo_sq.png" width="200" height="200"> <img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/3_stickers/hs17/joydivision/hs17_joyd_final_300_2in.png" width="200" height="200">  <img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/3_stickers/hs18/nirvana.jpg" width="200" height="200">
 
 
-
-
-
 ## [T-shirts / Sweaters](https://github.com/hackseq/hackseq18/issues/39)
 At hackseq18 we printed our first set of T-shirts / Sweaters. The cost was pretty high at ~$15/sweater.
 - Tie-dye sweaters (we did the tye-die in a mol bio lab sink.
@@ -24,10 +21,13 @@ At hackseq18 we printed our first set of T-shirts / Sweaters. The cost was prett
 
 
 
-## Prizes
-The winning team (selected by people's choice) should receive a modest prize. Some examples include:
+## Prizes / Thank-you cards
+The winning team (selected by people's choice) should receive a modest prize:
 - A visa-gift card (~$100/team member)
 - We spray-painted Floppy Disks to give out a physical award. MiniDisc awards for future years would be sweet.
 
+We offered day-of volunteers ~$20-$50 gift cards depending on their involvement.
+Team leads may get a small thank-you $50 gift card.
+
 ## Sponsor Swags
-Reach out the sponsors ~1-2 months ahead of the event and ask if they have any swag to give out. Examples include: Pens, Mugs (bionformatics.ca), stickers, t-shirts
+Reach out the sponsors ~1-2 months ahead of the event and ask if they have any swag to give out. Examples include: Pens, Mugs (bionformatics.ca), stickers, t-shirts, etc...
