@@ -34,7 +34,7 @@ After participant sorting, I wrote and sent emails to all projects sorted partic
 
 Right before participant applications were closed, and before we sorted out participants into teams, we sent out an update email to team leads (mid Sept). The email reminder is [here](https://docs.google.com/document/d/12k6QdH9RIBdtboAF7C8Lhyk-MRApmYsfWHdpT31D44g/edit).
 
-I also sent out the emails the day before the event to the participants and to the team leads. The email is ([here](https://docs.google.com/document/d/1VVZLg0q1vfqpfQ9okInLD4BDJ-GByBfMzC7tQvH4RMY/edit). 
+I also sent out the emails the day before the event to the participants and to the team leads. The email is [here](https://docs.google.com/document/d/1VVZLg0q1vfqpfQ9okInLD4BDJ-GByBfMzC7tQvH4RMY/edit). 
 
 > Note I: We have not anticipated that we get the high number of participant applications relative to the small number of projects we had this year. We probably should have noted that applying does not guarantee a spot if we think that we can't accommodate that many participants.
 
