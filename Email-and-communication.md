@@ -9,8 +9,19 @@ One of my (baraaorabi's) main tasks was to ensure that mailing list is up to dat
 Another thing that I had to do was to always check the email and address any questions that people might have. This was especially important during the RSVP period in the last two weeks before the event. 
 
 ## Sending out Team Lead & Participant applications announcements
-We sent emails to our mail list for team lead applications in late April.
-We the same regarding opening the participant applications in late August.
+We sent emails to our mail list for team lead applications in late April. A draft of the email is [here](https://docs.google.com/document/d/1ni3ePrioTL88tFjaSwRoA_ufd6He835qntCu--gdgOA/edit#).
+We sent out announcements regarding opening the participant applications in late August. A draft of the email for participant applications are [here](https://docs.google.com/document/d/1mp3-w_DRb4BFCqZSlDZkRriEWXlas25mCqKRS-PsReQ/edit).
+
+Among the places we advertised to:
+- Our own hackseq mailing list
+- UBC/SFU Bioinformatics Program (sharonr@bcgsc.ca)
+- MedGen
+- UBC Physics
+- SFU Computing Science Grad mail list
+- SFU Math
+- Professors:
+  - Max Libbrecht (SFU)
+  - Kay C Wiese (SFU)
 
 ## Sending out RSVP's and email reminders
 After participant sorting, I wrote and sent emails to all projects sorted participants. I also sent out the emails the day before the event to the participants ([template](https://github.com/hackseq/hackseq18/issues/37)) and to the team leads ([template](https://github.com/hackseq/hackseq18/issues/38)). 
