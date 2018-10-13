@@ -19,13 +19,22 @@ Among the places we advertised to:
 - UBC Physics
 - SFU Computing Science Grad mail list
 - SFU Math
+- SFU Omics
+- VanBug 
+- ECOSCOPE mailing list
 - Professors:
   - Max Libbrecht (SFU)
   - Kay C Wiese (SFU)
+  - Faraz Hack (VPC)
+- ChallengeRocket
+- (Others)[https://github.com/hackseq/hackseq18/issues/13]
 
 ## Sending out RSVP's and email reminders
-After participant sorting, I wrote and sent emails to all projects sorted participants. I also sent out the emails the day before the event to the participants ([template](https://github.com/hackseq/hackseq18/issues/37)) and to the team leads ([template](https://github.com/hackseq/hackseq18/issues/38)). 
-We sent out the first batch of RSVP's the day after sorting the participants. We did the sorting in late Sept, the week right after having closed participant applications.
+After participant sorting, I wrote and sent emails to all projects sorted participants. We sent out the first batch of RSVP's the day after sorting the participants (26th of Sept). That was about a week after closing the participant applications (21st of Sept). A sample RSVP email is [here](https://docs.google.com/document/d/163HqB1LffqQ5yBh00oMTodt26QQ9DywL2mGOW_gL5fI/edit#).
+
+Right before participant applications were closed, and before we sorted out participants into teams, we sent out an update email to team leads (mid Sept). The email reminder is [here](https://docs.google.com/document/d/12k6QdH9RIBdtboAF7C8Lhyk-MRApmYsfWHdpT31D44g/edit).
+
+I also sent out the emails the day before the event to the participants and to the team leads. The email is ([here](https://docs.google.com/document/d/1VVZLg0q1vfqpfQ9okInLD4BDJ-GByBfMzC7tQvH4RMY/edit). 
 
 > Note I: We have not anticipated that we get the high number of participant applications relative to the small number of projects we had this year. We probably should have noted that applying does not guarantee a spot if we think that we can't accommodate that many participants.
 
