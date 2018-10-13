@@ -5,13 +5,24 @@ No event is complete without \#SWAG
 Every hackseq has offered stickers for people to put on their laptops/gear. This is a great way to remind people throughout the year about hackseq and meet people who have a hackseq sticker (it's happened).
 - Each sticker is bioinformatics homage on an iconic band-logo or album-cover.
 - Stickers square 2" x 2" with rounded corners.
-- Printed with [Oddball Workshop](www.oddballworkshop.com/) they do a good job. ~$50 for 140. 
+- Printed with [Oddball Workshop](www.oddballworkshop.com/) they do a good job. ~$50 for 140.
+
+### Examples
+ <img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/0_logo/hackseq_logo_sq.png" width="200" height="200"> <img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/3_stickers/hs17/joydivision/hs17_joyd_final_300_2in.png" width="200" height="200">  <img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/3_stickers/hs18/nirvana.jpg" width="200" height="200">
+
+
+
+
 
 ## [T-shirts / Sweaters](https://github.com/hackseq/hackseq18/issues/39)
 At hackseq18 we printed our first set of T-shirts / Sweaters. The cost was pretty high at ~$15/sweater.
 - Tie-dye sweaters (we did the tye-die in a mol bio lab sink.
 - Screen printed on the hackseq logo at [Artee](http://www.artee.ca/)
 - Strongly suggest to keep the DIY attitude, make black [bleach-spray paint](https://www.instructables.com/id/How-to-bleach-shirts-with-custom-designs/) with a laser-cut or 3D printed hackseq logo stencil. They will be cheap enough that we could get one for every participant even.
+
+<img src="https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/5_photos/hs18/TieDye.JPG" height="200">
+
+
 
 ## Prizes
 The winning team (selected by people's choice) should receive a modest prize. Some examples include:
