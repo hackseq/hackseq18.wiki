@@ -9,7 +9,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 ## Roles
 - [Email and Communications](https://github.com/hackseq/hackseq18/wiki/Email-and-communication)
 - [General Logistics](https://github.com/hackseq/hackseq18_private/wiki/Logistics)
-- Participant Applications
+- [Participant Applications](https://github.com/hackseq/hackseq18/wiki/Participant-Applications)
 - Secretary
 - [Social Media](https://github.com/hackseq/hackseq18/wiki/Social-Media)
 - [Sponsorship and Financing](https://github.com/hackseq/hackseq18_private/wiki/Sponsorship)
