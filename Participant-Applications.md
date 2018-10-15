@@ -4,7 +4,7 @@
 - Prepare the participant application form. The 2018 form can be found in the hackseq drive [here](https://docs.google.com/forms/d/1ugfLeciA_CiZqzxJtVT_2Vwi3lNrnUKGSUhQPwHbghs/edit). (Note, you need to be logged in to the hackseq account to view the form, since applications are now closed).
 - Set an opening and closing date for applications
 - Advertise the participant applications
-- Form a sub-committee to sort through the applications and assign participants to teams. Please see the [Participant Sorting and RSVPs page](https://github.com/hackseq/hackseq18/wiki/Participant-Sorting-&-RSVP) for more details.
+- Form a sub-committee to sort through the applications and assign participants to teams. Please see the [Participant Sorting and RSVP page](https://github.com/hackseq/hackseq18/wiki/Participant-Sorting-&-RSVP) for more details.
 - Send out emails with RSVPs for the accepted participants (coordinate with the communications lead). RSVPs are important to reduce the number of unexpected no-shows (affects catering order, and prevents others that applied from receiving a seat)
 - Send team leads a list of their participants with contact information
 
