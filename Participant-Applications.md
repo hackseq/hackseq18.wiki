@@ -18,7 +18,7 @@
 - Keep track of where the participant applications in a spreadsheet accessible to all organizers (keeps things from being sent somewhere twice)
 - Ideas for where to send the application information:
   - hackseq mailing list
-  - Bioinformatics program at UBC-SFU (via [Sharon](sharonr@bcgsc.ca) currently)
+  - Bioinformatics program at UBC-SFU (via Sharon(sharonr@bcgsc.ca) currently)
   - Departments at both SFU and UBC to send to their mailing lists
   - Omics @ SFU group and other relevant students groups at SFU and UBC
   - VanBUG - they will advertise at the September monthly meeting
