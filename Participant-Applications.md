@@ -13,7 +13,7 @@
 - The team lead selection/projects must be finalized before participant applications can open up. Make sure to advocate and enforce a deadline for the team lead applications set a few weeks before you want to open participant applications
 - Incoming graduate students will not start until September, so keep the applications open at least 1-2 weeks into September to give them a chance to enter
 
-### Advertising
+### Advertising:
 - Ask a student from UBC/SFU (whichever you are not affiliated with) to help with advertising at that university
 - Keep track of where the participant applications in a spreadsheet accessible to all organizers (keeps things from being sent somewhere twice)
 - Ideas for where to send the application information:
