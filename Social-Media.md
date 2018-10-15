@@ -15,8 +15,11 @@ Noushin Nabavi [@NoushinN](https://github.com/NoushinN)
 
 - Find out about the lead twitter accounts in the city and follow their activities closely to share with hackseq audience
 - Advertise interesting community projects with the hackseq members
+- Identify startups and successful biotech companies and re(tweet) their interesting activities: e.g. Molecular You, GenomeDX, Contextual Genomics, e @ UBC
 - Co-celebrate the achievements of faculty and students as well as the broader professional communities by retweeting congratulation posts
 - Create excitement before the team lead recruitment phase through showcasing outcome of previous years works and expectations
+- Build relationships with the audience and clients through the tweet posts
 - Create excitement and encouragement for participants to enrol in hackseq in the recruitment phase
 - Advertise interesting blogs and journals and discuss some posts
+- Contact VanHack as well as other clients close to the hackathon date and ask for advertisement of hackseq event
 - Suggestion for groups to be followed: Student Biotechnology Network, GrasPods, Postdoc Association, Science in the City, UBC clubs, SFU clubs, Graduate Student Associations at UBC and SFU, LightLabs, RLadies, Women in Tech, Code for Canada, Ladies Learning Code, etc. 
