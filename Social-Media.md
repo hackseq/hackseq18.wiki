@@ -5,7 +5,7 @@ As a Social Media Specialist, you'll be an integral part of the collaborative ha
 
 
 ### Contact Information
-\<Noushin Nabavi\> : \<nabavinoushin@gmail.com\>
+Noushin Nabavi: [@NoushinN](https://github.com/NoushinN)
 
 ## Skillsets
 - Proficiency in <research> is an asset to this role because you will be deciding on interesting material to share with the larger community.
