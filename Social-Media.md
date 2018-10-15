@@ -11,7 +11,7 @@ As a Social Media Specialist, you'll be an integral part of the collaborative ha
 - Proficiency in <research> is an asset to this role because you will be deciding on interesting material to share with the larger community.
 - Also should be <ready to have fun with posts>
 
-# Outline of Tasks (twitter activities)
+# Outline of Tasks
 
 - Find out about the lead twitter accounts in the city and follow their activities closely to share with hackseq audience
 - Advertise interesting community projects with the hackseq members
