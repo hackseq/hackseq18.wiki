@@ -1,5 +1,5 @@
 # <Social Media Specialist>
-Brief Description of the role, what you did and time commitment over the year.
+# Brief Description of the role, what you did and time commitment over the year.
 
 As a Social Media Specialist, you'll be an integral part of the collaborative hackseq organizing team and responsible for relaying interesting community events to a larger and broader audience. In my role as a Social Media Specialist, I monitored Twitter and Facebook accounts as well as blogs to identify posts that would be of interest to hackseq audience. In addition, I took ownership of the audience and so performed research for interesting posts, built upon the previous years' hackseq brand, and responded to a variety of comments to increase owner satisfaction and loyalty. Increased membership by 20% within my time (March until October 2018). I would tweet 5-10 times a week. The contexts of (re)tweets varied between advertising for local events, celebrating achievements of faculty and students, sharing interesting blogs and journal articles, as well as fun facts. 
 
