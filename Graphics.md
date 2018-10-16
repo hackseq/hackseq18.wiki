@@ -14,7 +14,7 @@
 - [Social Media](https://github.com/hackseq/hackseq_graphics/tree/master/2_socialmedia/twitter)
 - [Stickers](https://github.com/hackseq/hackseq_graphics/tree/master/3_stickers)
 - [Stationary / Nametags / Various](https://github.com/hackseq/hackseq_graphics/tree/master/4_various)
-- [Event Photos](https://github.com/hackseq/hackseq_graphics/tree/master/5_photos]
+- [Event Photos](https://github.com/hackseq/hackseq_graphics/tree/master/5_photos)
 
 ### Website Style Guide
 ![Style Guide](https://raw.githubusercontent.com/hackseq/hackseq_graphics/master/StyleGuide.png)
