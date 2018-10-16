@@ -2,7 +2,7 @@
 As a Social Media Specialist, you'll be an integral part of the collaborative hackseq organizing team and responsible for relaying interesting community events to a larger and broader audience. In my role as a Social Media Specialist, I monitored Twitter and Facebook accounts as well as blogs to identify posts that would be of interest to hackseq audience. In addition, I took ownership of the audience and so performed research for interesting posts, built upon the previous years' hackseq brand, and responded to a variety of comments to increase owner satisfaction and loyalty. Increased membership by 20% within my time (March until October 2018). I would tweet 5-10 times a week. The contexts of (re)tweets varied between advertising for local events, celebrating achievements of faculty and students, sharing interesting blogs and journal articles, as well as fun facts.  
 
 ## Contact Information
-Please contact Noushin Nabavi if you need any more information on this role or have any questions: [@NoushinN](https://github.com/noushinN)
+Please contact [Noushin Nabavi](nabavinoushin@gmail.com) if you need any more information on this role or have any questions [@NoushinN](https://github.com/noushinN) 
 
 ## Skill set
 - Proficiency in research is an asset to this role because you will be deciding on interesting material to share with the larger community, build networks with experts, promote community events, celebrate the success of students and faculty.  
