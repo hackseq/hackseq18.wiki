@@ -1,5 +1,5 @@
 # Intro
-In this document we try document our efforts as organizers of hackseq18 since March 2018 until the event
+In this document we try documenting our efforts as organizers of hackseq18 since March 2018 until the event
 
 # Organizers
 The team consisted of 10 organizers this year with roles/tasks broken down in the following categories. Click on each task to go to see further details
