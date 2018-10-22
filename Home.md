@@ -28,3 +28,7 @@ The team consisted of 10 organizers this year with roles/tasks broken down in th
 ## Timeline
 - [hackseq2018](https://github.com/hackseq/hackseq18/wiki/hackseq2018-timeline)
 - suggested breakdown of timeline
+
+# Team Leader and Participants
+- Team Leader Role Information
+- Participant Role Information
