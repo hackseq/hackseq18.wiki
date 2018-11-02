@@ -1,5 +1,3 @@
-# Team leader applications
-
 ## Responsibilities
 
 * Prepare the team leader application form
