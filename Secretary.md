@@ -21,5 +21,5 @@ Your job is to make sure everyone else knows what their jobs are
   - make check list of tasks with a header per person
 - open new issue for next meeting with doodle (see prior to meeting)
 
-##In general
+## In general
 Keep an eye on other discussions and issues to take note of topics that need to be covered in person at meetings
