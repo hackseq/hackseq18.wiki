@@ -11,13 +11,13 @@ Our meetings were held at BCCRC either in a lab meeting room (when available) or
 
 Earlier meetings occurred approx. once a month to every 2 weeks. Closer to the date, we had scheduled weekly meetings
 
-## [#1: March 12th](https://github.com/hackseq/hackseq18/issues/1)
+## [#1: March 12](https://github.com/hackseq/hackseq18/issues/1)
 This is a transition meeting where previous years' organizers meet the new ones
 ### Key points
 - baseline of what needs to be done in the next year
 - any major things to note (structure, general logistics, etc)
 
-## [#2: March 26th](https://github.com/hackseq/hackseq18/issues/2)
+## [#2: March 26](https://github.com/hackseq/hackseq18/issues/2)
 ### Key points
 - assign each organizer a role
 - generally discuss milestones for each role
@@ -56,9 +56,71 @@ This is a transition meeting where previous years' organizers meet the new ones
 - change frequency of organizational meetings
 - confirmed team leaders
   - have project description pages
+  - discussion of travel funding for Team Leaders
 - confirmed location booking 
 - first wave of participant application emails for **Aug. 13**
 
 
-## [#7: July 30](https://github.com/hackseq/hackseq18/issues/18)
+## [#8: August 21](https://github.com/hackseq/hackseq18/issues/22)
 ### Key points
+- participant applications opened for a week
+  - discussion for and divided up advertising
+  - venues of application advertisement
+- set first application deadline for Sept 14 (~3 weeks)
+- start looking for food sponsors
+- discuss more frequent meeting times
+
+## [#9: September 9](https://github.com/hackseq/hackseq18/issues/23)
+### Key points
+- meeting start being every week
+- swag
+  - look into sticker printing
+  - shirt quotes
+- make participant sorting committee
+- confirm Team Leader attendance
+  - send out to do list (applicant packages)
+
+## [#10: September 13](https://github.com/hackseq/hackseq18/issues/27)
+### Key points
+- updated application numbers
+  - start discussion of group sizes
+- finalize swag ideas and timelines (e.g. tie-dye)
+- finalize classroom bookings
+- food
+  - ~6 week deadline for food sponsorship
+  - look into social venues
+- reminder emails to TLs about time, approx participant numbers, etc.
+
+## [#11: September 20](https://github.com/hackseq/hackseq18/issues/29)
+### Key points
+- pricing for swag + purchase
+- team planning
+  - send out emails of acceptances + RSVP in waves
+- confirm computing resources
+- finalize catering numbers
+- prize + contest discussions
+
+## [#12: September 27](https://github.com/hackseq/hackseq18/issues/33)
+### Key points
+- debrief RSVP and sorting
+- check back in with sponsors for details
+- set up Slack
+- prepare pre and/or post survey
+
+## [#13: October 4](https://github.com/hackseq/hackseq18/issues/34)
+### Key points
+- swag (almost) delivered/accounted for
+- add TLs to Slack
+- send out reminder emails to participants
+- Github set up
+- finalized social location
+- writing workshop planned
+- confirm computing resources with provider and TLs
+- make logistics to do list for last meeting
+
+
+## [#14: October 11](https://github.com/hackseq/hackseq18/issues/36)
+### Key points
+- last minute items
+- divide up early mornings between organizers
+
