@@ -3,7 +3,7 @@ Located here is the timeline for hackseq18 broken down by date to event. For tim
 # Overview
 general breakdown of the months/weeks of organization into phases
 ## Phase I: General organization
-Time frame: Approx. 7 months to 4 months prior to event
+Time frame: Approx. **7 months to 4 months** prior to event
 - meetings held approx. 1x/month
 ### Key Milestones
 - assign roles
@@ -16,7 +16,7 @@ Time frame: Approx. 7 months to 4 months prior to event
 
 
 ## Phase II: Applications
-Time frame: Approx. 4 months to 2 months prior to event
+Time frame: Approx. **4 months to 2 months** prior to event
 - meetings held approx. 2x/month to biweekly
 ### Key Milestones
 - finalize team leaders
@@ -25,7 +25,7 @@ Time frame: Approx. 4 months to 2 months prior to event
 - food sponsorships
 
 ## Phase III: Final stretch
-Time frame: Approx. 2 months to event onward
+Time frame: Approx. **2 months to event onward**
 - meetings held biweekly to once a week (one month to event)
 ### Key Milestones
 - participants sorted
