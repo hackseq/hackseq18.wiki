@@ -1,5 +1,5 @@
 # HackSeq Secretary
-Your job is to make sure everyone else knows what their jobs are
+Your job is to make sure everyone else knows what their jobs are. 
 
 # Main responsibilities
 ## Prior to Meetings
@@ -7,6 +7,7 @@ Your job is to make sure everyone else knows what their jobs are
   - confirm meeting date and location ~1 week from meeting
 2. Make Agenda (anticipated topics for the upcoming meeting)
   - encourage other organizers to fill in
+  - for timelines of tasks, see [hackseq2018 timeline](https://github.com/hackseq/hackseq18/wiki/hackseq2018-timeline)
 
 ## During meeting
 - lead group through proposed agenda
