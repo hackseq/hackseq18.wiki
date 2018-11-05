@@ -8,11 +8,19 @@ You are the technological butterfly upon which hackseq soars. You are in charge 
 \<Emre \> : \<Your Email\>
 
 ## Skillsets
-- Proficiency in <Skill 1> is an asset to this role because...
-- Also should be <Skill 2>
+- Proficiency in technology set-up, including expertise in use of CPU clusters
 
 # Outline of Tasks
-Create a list of the core tasks (if it applies to you) that you accomplished at each phase of hackseq organization. Think of the specific tasks and the tips/information you think will be most useful to future organizers.
+
+## GSC ORCA
+* The GSC provided us with 2 servers running ORCA in 2018
+* For information on ORCA visit: http://www.bcgsc.ca/services/orca
+* Contact orca@bcgsc.ca
+
+## WiFi
+* Contact UBC IT with information on the event and dates. They will respond with a quote and a request for SSID and password. Specifics on how much we've paid for WiFi can be found in the private hackseq Github issues.
+
+# Timeline
 
 ## Pre-Recruitment Phase
 - You've got your organizing committee, this is the ramp-up time leading to Team Lead Recruitment Phase
