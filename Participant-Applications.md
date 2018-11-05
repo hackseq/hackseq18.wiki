@@ -9,7 +9,7 @@
 - Send team leads a list of their participants with contact information
 
 ### Important Considerations for Application Period:
-- We received more applications than we could accept for this year, so definitely do not open the applications for longer than we did (one month).
+- We received more applications than we could accept for this year, so definitely do not open the applications for longer than we did (Opened for one month in 2018 extending from August 16 - September 21).
 - The team lead selection/projects must be finalized before participant applications can open up. Make sure to advocate and enforce a deadline for the team lead applications set a few weeks before you want to open participant applications
 - Incoming graduate students will not start until September, so keep the applications open at least 1-2 weeks into September to give them a chance to enter
 
