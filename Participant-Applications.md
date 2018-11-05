@@ -15,7 +15,7 @@
 
 ### Advertising:
 - Ask a student from UBC/SFU (whichever you are not affiliated with) to help with advertising at that university
-- Keep track of where the participant applications in a spreadsheet accessible to all organizers (keeps things from being sent somewhere twice)
+- Keep track of where the participant applications have already been sent in a spreadsheet accessible to all organizers (keeps things from being sent somewhere twice)
 - Ideas for where to send the application information:
   - hackseq mailing list
   - Bioinformatics program at UBC-SFU (via Sharon(sharonr@bcgsc.ca) currently)
