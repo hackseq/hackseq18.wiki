@@ -18,7 +18,7 @@ Please email [Noushin Nabavi](nabavinoushin@gmail.com) if you need any more info
 - Create excitement and encouragement for participants to enrol in hackseq in the recruitment phase.  
 - Advertise interesting blogs and journals and discuss some posts.  
 - Contact VanHack as well as other clients close to the hackathon date and ask for advertisement of hackseq event.  
-- Suggestion for groups to be followed: Student Biotechnology Network, ECOSCOPE, GrasPods, Postdoc Association, Science in the City, various UBC and SFU student or academic clubs, Graduate Student Associations at UBC and SFU, LightLabs, RLadies, Women in Tech, Code for Canada, Ladies Learning Code, etc.  
+- Suggestion for groups to follow-up with: Student Biotechnology Network, ECOSCOPE, GrasPods, Postdoc Association, Science in the City, various UBC and SFU student or academic clubs, Graduate Student Associations at UBC and SFU, LightLabs, RLadies, Women in Tech, Code for Canada, Ladies Learning Code, etc.  
 
 
 
